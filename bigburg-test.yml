@@ -1,0 +1,12 @@
+# bigburg-test.yml: the site's checks in bigburg test. `bbtest sync` makes the dashboard match this file.
+# Uptime only: this is the login server for YTSkola, a third-party product, so it gets no snippet and no form tests.
+version: 1
+
+site:
+  url: https://auth.ytskola.com/
+  name: YTSkola auth (Zitadel)
+
+uptime:
+  expectedText: Prijava
+
+levels: [1]
